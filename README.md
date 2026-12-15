@@ -1,5 +1,4 @@
 # AGENTIC_AI
-IIT_10_SUNBEAM_PUNE 
 # Sunbeam Pune Internship – Python Essentials , Agentic AI & Generative AI
 
 ##  About
