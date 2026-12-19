@@ -6,7 +6,6 @@ Welcome to my **Agentic AI Internship Learning Repository**, documenting my tech
 
 This repository showcases my journey from Python programming fundamentals to building intelligent applications using Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Agentic AI frameworks.
 
----
 
 ## 🎯 Learning Objectives
 
