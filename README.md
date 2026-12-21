@@ -21,7 +21,7 @@ This repository showcases my journey from Python programming fundamentals to bui
 - Understand AI agents, Agentic RAG, and agentic workflows.
 - Build intelligent applications using LangGraph.
 
----
+
 
 ## 📚 Training Roadmap
 
