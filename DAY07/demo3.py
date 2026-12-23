@@ -82,7 +82,5 @@ while True:
         ]
     })
 
-    #for msg in result["messages"]:
-    #    print(msg)
     answer = result["messages"][-1]
     print("Answer:", answer.content)
