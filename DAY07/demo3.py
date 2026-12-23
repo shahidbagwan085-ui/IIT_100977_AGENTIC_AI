@@ -1,10 +1,11 @@
+# Agent with multiple tools -- Using langchain v1
 from langchain.chat_models import init_chat_model
 from langchain.agents import create_agent
 from langchain.tools import tool
-from dotenv import load_dotenv
 from datetime import datetime
 import requests
 import os
+from dotenv import load_dotenv
 
 load_dotenv()
 
@@ -58,7 +59,7 @@ def current_datetime():
 llm = init_chat_model(
         "groq:qwen/qwen3.8-27b", 
         api_key = os.getenv("GROQ"),
-        temperature = 1.0
+        temperature = 0.0
     )
 tools = [ calculator, get_weather, write_file, current_datetime ]
 
@@ -82,5 +83,7 @@ while True:
         ]
     })
 
+    #for msg in result["messages"]:
+    #    print(msg)
     answer = result["messages"][-1]
     print("Answer:", answer.content)

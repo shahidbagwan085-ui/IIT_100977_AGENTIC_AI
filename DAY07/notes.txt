@@ -1,0 +1,5 @@
+Date & Time: 23-Dec-2026_12-15-54
+City: Pune
+Current Temp: 30.64°C
+Feels Like Temp: 28.9°C
+Difference: 1.74°C
